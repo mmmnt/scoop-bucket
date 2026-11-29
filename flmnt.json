@@ -1,19 +1,19 @@
 {
-    "version": "2.0.0",
+    "version": "2.1.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mmmnt/flmnt-cli/releases/download/v2.0.0/flmnt_2.0.0_windows_amd64.zip",
+            "url": "https://github.com/mmmnt/flmnt-cli/releases/download/v2.1.0/flmnt_2.1.0_windows_amd64.zip",
             "bin": [
                 "flmnt.exe"
             ],
-            "hash": "2a8fadd6626b68175838b6b7bd0e23f8bca4b8815696171855bf6520347f9e6e"
+            "hash": "d03c4378a6d3aebdbd7a3aac28d287d7af8f5963939e643decf5b4e098c01de5"
         },
         "arm64": {
-            "url": "https://github.com/mmmnt/flmnt-cli/releases/download/v2.0.0/flmnt_2.0.0_windows_arm64.zip",
+            "url": "https://github.com/mmmnt/flmnt-cli/releases/download/v2.1.0/flmnt_2.1.0_windows_arm64.zip",
             "bin": [
                 "flmnt.exe"
             ],
-            "hash": "48a2e4001df51265743835ad723abe6a29499c5c5a6406f422740ee974aeb3c9"
+            "hash": "1bb5fdc2ca8012e6086abbd14e3dd8fdbac9a9b7c377f4314684623beb0bbe40"
         }
     },
     "homepage": "https://flmnt.dev",
